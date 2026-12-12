@@ -1,0 +1,21 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maggic-risk"
+version = "0.1.0"
+description = "Reusable MAGGIC heart failure risk calculation engine"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0"
+]
+
+[project.optional-dependencies]
+api = ["fastapi", "uvicorn"]
+demo = ["streamlit"]
+dev = ["pytest", "pytest-cov", "httpx"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
